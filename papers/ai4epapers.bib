@@ -1215,7 +1215,7 @@ theoretical optimum scenario, and only 40% in an uncoordinated business-as-usual
 
 @InProceedings{karabulut2025sgc,
   author          = {Karabulut, Burak and Manna, Carlo and Develder, Chris},
-  booktitle       = {Proc. IEEE Conf. Commun., Control and Comput. Techn. for Smart Grids (SmartGridComm 2025)},
+  booktitle       = {Proc. IEEE Int. Conf. Commun., Control and Comput. Technol. for Smart Grids (SmartGridComm 2025)},
   title           = {Generalization of graph neural network models for distribution grid fault detection},
   year            = {2025},
   address         = {Toronto, Canada},
@@ -1223,7 +1223,7 @@ theoretical optimum scenario, and only 40% in an uncoordinated business-as-usual
   abstract        = {Fault detection in power distribution grids is critical for ensuring system reliability and preventing costly outages. Moreover, fault detection methodologies should remain robust to evolving grid topologies caused by factors such as reconfigurations, equipment failures, and Distributed Energy Resource (DER) integration. Current data-driven state-of-the-art methods use Recurrent Neural Networks (RNNs) for temporal modeling and Graph Neural Networks (GNNs) for spatial learning, in an RNN+GNN pipeline setting (RGNN in short). Specifically, for power system fault diagnosis, Graph Convolutional Networks (GCNs) have been adopted. Yet, various more advanced GNN architectures have been proposed and adopted in domains outside of power systems. In this paper, we set out to systematically and consistently benchmark various GNN architectures in an RNN+GNN pipeline model. Specifically, to the best of our knowledge, we are the first to (i) propose to use GraphSAGE and Graph Attention (GAT, GATv2) in an RGNN for fault diagnosis, and (ii) provide a comprehensive benchmark against earlier proposed RGNN solutions (RGCN) as well as pure RNN models (especially Gated Recurrent Unit (GRU)), particularly (iii) exploring their generalization potential for deployment in different settings than those used for training them. Our experimental results on the IEEE 123-node distribution network show that RGATv2 has superior generalization capabilities, maintaining high performance with an F1-score reduction of ~12% across different topology settings. In contrast, pure RNN models largely fail, experiencing an F1-score reduction of up to ~60%, while other RGNN variants also exhibit significant performance degradation, i.e., up to ~25% lower F1-scores.},
   area            = {smartgrid},
   arxiv           = {https://arxiv.org/abs/2510.03571v1},
-  doi             = {10.1109/SmartGridComum65349.2025.11204594},
+  doi             = {10.1109/SmartGridComm65349.2025.11204594},
   publicationtype = {P1},
   timestamp       = {2025.09.29},
 }
@@ -1351,6 +1351,21 @@ theoretical optimum scenario, and only 40% in an uncoordinated business-as-usual
   doi             = {10.1016/j.egyai.2026.100920},
   publicationtype = {A1},
   timestamp       = {2026.12.01},
+}
+
+@InProceedings{karabulut2026sgc,
+  author          = {Karabulut, Burak and Arowolo, Olayiwola and Manna, Carlo and Develder, Chris and Cremer, Jochen},
+  booktitle       = {Proc. IEEE Int. Conf. Commun., Control and Comput. Technol. for Smart Grids (SmartGridComm 2026},
+  title           = {Assessing the generalization of graph neural networks for fault location across increasing distributed energy resource penetration levels},
+  year            = {2026},
+  address         = {College Station, TX, USA},
+  month           = {26--29 Oct.},
+  abstract        = {Accurate fault location is critical for distribution network reliability. However, increasing distributed energy resource (DER) penetration complicates fault location due to intermittent generation and bidirectional power flows that reshape fault signatures. Spatio-Temporal Graph Neural Networks (STGNNs) have shown promise by jointly modeling spatial and temporal dependencies, but their behavior under increasing DER penetration has not been studied rigorously. In this paper, we (i) systematically benchmark spatio-temporal graph attention network (STGATv2) against purely temporal (gated recurrent unit, GRU), purely spatial (GATv2) and traditional machine learning baselines, and (ii) evaluate how well models generalize across increasing DER penetration levels (10%, 25%, 50%) on a reconfigured IEEE 123-bus feeder with multiple DER injection points and moderate-to-high impedance faults. Results show that STGATv2 consistently outperforms neural baselines, achieving 92-94% macro F1 in-distribution. Notably, generalization across penetration levels is asymmetric: training at 50% penetration retains near in-distribution F1 score at lower levels, whereas training at 10% degrades substantially at 50% - with STGATv2 retaining 81-84% F1 under these drastic shifts, substantially higher than GATv2 and GRU which drop to 69-74% F1 and 73-75% F1 respectively. Under realistic measurement noise, STGATv2 maintains > 85% F1, while GRU drops as low as 33.5% F1, highlighting the critical role of topological awareness for robust fault location in active distribution networks.},
+  area            = {smartgrid},
+  arxiv           = {https://arxiv.org/abs/2607.29293},
+  doi             = {10.1109/SmartGridComm69338.2026.11801350},
+  publicationtype = {P1},
+  timestamp       = {2026.10.26},
 }
 
 @Comment{jabref-meta: databaseType:bibtex;}
